@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="logo.png" width="96" alt="XION Player" />
+  <img src="xion-icon.gif" width="96" alt="XION Player" />
   <h1>XION Player</h1>
   <p>Next-gen Electron desktop music player for Windows with real-time synced lyrics, 15 customizable themes, Discord Rich Presence, playlist management, and built-in auto-updates.</p>
 </div>
